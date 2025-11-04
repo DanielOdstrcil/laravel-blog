@@ -80,3 +80,4 @@ $ php artisan serve
 
 
 
+# laravel-blog
